@@ -88,7 +88,7 @@ SoundRecorder.resize(from, to)
 API
 ---
 
-# SoundRecorder
+# ASCIIe
 
 Create resizer instance with given config (optional):
 
